@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdulrahman Mohammed - Software Engineer</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+    :root {
+      --primary-blue: #0A66C2;
+      --accent-blue: #0077B5;
+      --light-gray: #f0f2f5;
+      --dark-gray: #4a4a4a;
+      --white: #ffffff;
+      --section-bg: #e9ecef;
+
+      /* Dark theme variables */
+      --bg-dark: #121212;
+      --text-dark: #e0e0e0;
+      --card-dark: #1e1e1e;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      line-height: 1.6;
+      color: var(--dark-gray);
+      background-color: var(--white);
+      transition: background 0.3s, color 0.3s;
+      scroll-behavior: smooth;
+    }
+
+    body.dark {
+      background: var(--bg-dark);
+      color: var(--text-dark);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 2rem;
+    }
+
+    section {
+      padding: 4rem 0;
+    }
+
+    h2 {
+      font-size: 2.5rem;
+      color: var(--primary-blue);
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+
+    /* Header Navigation */
+    .header-nav {
+      background: var(--white);
+      box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      transition: background 0.3s, box-shadow 0.3s;
+    }
+
+    body.dark .header-nav {
+      background: var(--card-dark);
+    }
+
+    .nav-container {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+    }
+
+    .logo {
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--primary-blue);
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 1.5rem;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: inherit;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .nav-links a:hover {
+      color: var(--primary-blue);
+    }
+
+    .theme-toggle {
+      cursor: pointer;
+      font-size: 1.2rem;
+      border: none;
+      background: transparent;
+      color: inherit;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+      color: var(--white);
+      padding: 7rem 0 5rem;
+      margin-top: 60px;
+    }
+
+    .hero-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .profile-img-container {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      overflow: hidden;
+      margin-bottom: 1.5rem;
+      border: 4px solid var(--white);
+    }
+
+    .profile-img-container img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      font-weight: 700;
+    }
+
+    .hero p {
+      max-width: 700px;
+      margin: 1rem auto 2rem;
+      font-size: 1.1rem;
+    }
+
+    /* About Section */
+    #about .container {
+      display: flex;
+      gap: 2rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+
+    .about-image img {
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .about-content {
+      flex: 1;
+      font-size: 1.1rem;
+    }
+
+    /* Sections box */
+    .section-box {
+      background: var(--section-bg);
+      border-radius: 10px;
+      padding: 2rem;
+    }
+
+    body.dark .section-box {
+      background: var(--card-dark);
+    }
+
+    /* Lists */
+    .education-item, .experience-item, .project-card {
+      background: var(--white);
+      padding: 1.5rem;
+      border-radius: 10px;
+      margin-bottom: 1rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    }
+
+    body.dark .education-item, 
+    body.dark .experience-item,
+    body.dark .project-card {
+      background: var(--card-dark);
+      box-shadow: none;
+    }
+
+    .education-item h3, .experience-item h3 {
+      color: var(--primary-blue);
+    }
+
+    /* Projects */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    /* Contact */
+    .contact-content {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 1.5rem;
+      text-align: center;
+    }
+
+    .contact-item {
+      background: var(--light-gray);
+      border-radius: 8px;
+      padding: 1.2rem;
+    }
+
+    body.dark .contact-item {
+      background: var(--card-dark);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--dark-gray);
+      color: var(--white);
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="header-nav">
+    <nav class="nav-container">
+      <div class="logo">Abdulrahman</div>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button class="theme-toggle" id="theme-toggle">🌙</button>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-container">
+      <div class="profile-img-container">
+        <img src="your-photo.jpg" alt="Profile Photo">
+      </div>
+      <h1>Abdulrahman Mohammed</h1>
+      <p>Junior Flutter Developer | Computer Science Student at Helwan University</p>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="about-image">
+        <img src="your-photo.jpg" alt="About Photo">
+      </div>
+      <div class="about-content">
+        <h2>About Me</h2>
+        <p>I am a Computer Science student at Helwan University with a strong foundation in software engineering. My main focus is on mobile app development using Flutter, where I enjoy building functional, user-friendly, and elegant applications. Alongside this, I have basic knowledge of web technologies (HTML, CSS, and JavaScript), which complements my mobile development skills.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="section-box">
+    <div class="container">
+      <h2>Education</h2>
+      <div class="education-item">
+        <h3>Bachelor of Computer Science</h3>
+        <p>Helwan University Cairo | 2021 - Present</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="section-box">
+    <div class="container">
+      <h2>Training & Experience</h2>
+      <div class="experience-item">
+        <h3>Flutter Trainee - DEPI</h3>
+        <p>2024 | Learned Flutter fundamentals and built apps with API integration and state management (Bloc).</p>
+      </div>
+      <div class="experience-item">
+        <h3>Full Stack Mobile Development Trainee - ITI</h3>
+        <p>2024 | Covered Dart, Flutter, Firebase, state management, and intro to web technologies.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section-box">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <div class="project-card">
+          <h3>Weather App</h3>
+          <p>Real-time weather forecast app built with Flutter and API integration.</p>
+        </div>
+        <div class="project-card">
+          <h3>BMI Calculator</h3>
+          <p>A simple Flutter app to calculate BMI with responsive UI.</p>
+        </div>
+        <div class="project-card">
+          <h3>Portfolio Website</h3>
+          <p>Responsive personal portfolio built with HTML, CSS, and JavaScript.</p>
+        </div>
+        <div class="project-card">
+          <h3>Internship Portal</h3>
+          <p>A microservices-based system for internship management.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <h2>Get In Touch</h2>
+      <div class="contact-content">
+        <div class="contact-item">
+          <h3>Email</h3>
+          <p><a href="mailto:your.email@example.com">your.email@example.com</a></p>
+        </div>
+        <div class="contact-item">
+          <h3>LinkedIn</h3>
+          <p><a href="https://www.linkedin.com/in/abdulrahman-mohammed" target="_blank">linkedin.com/in/abdulrahman-mohammed</a></p>
+        </div>
+        <div class="contact-item">
+          <h3>GitHub</h3>
+          <p><a href="https://github.com/Abdulrahman-20-3" target="_blank">github.com/Abdulrahman-20-3</a></p>
+        </div>
+        <div class="contact-item">
+          <h3>WhatsApp</h3>
+          <p><a href="https://wa.me/+20XXXXXXXXX" target="_blank">Start a chat</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 Abdulrahman Mohammed. All Rights Reserved.</p>
+  </footer>
+
+  <script>
+    const toggleBtn = document.getElementById('theme-toggle');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark');
+      toggleBtn.textContent = document.body.classList.contains('dark') ? '☀️' : '🌙';
+    });
+  </script>
+</body>
+</html>

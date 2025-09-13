@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulrahman Mohammed - Software Engineer</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+        :root {
+            --primary-blue: #0A66C2;
+            --accent-blue: #0077B5;
+            --light-gray: #f0f2f5;
+            --dark-gray: #4a4a4a;
+            --white: #ffffff;
+            --section-bg: #e9ecef;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: var(--dark-gray);
+            background-color: var(--white);
+            scroll-behavior: smooth;
+        }
+
+        /* General styles */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        section {
+            padding: 4rem 0;
+        }
+
+        h2 {
+            font-size: 2.5rem;
+            color: var(--primary-blue);
+            text-align: center;
+            margin-bottom: 3rem;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 70px;
+            height: 4px;
+            background: var(--primary-blue);
+            margin: 0.75rem auto 0;
+            border-radius: 2px;
+        }
+
+        /* Header Navigation */
+        .header-nav {
+            background: var(--white);
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--primary-blue);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-blue);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-blue), var(--accent-blue));
+            color: var(--white);
+            padding: 8rem 0 6rem;
+            margin-top: 72px;
+        }
+
+        .hero-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .profile-img-container {
+            position: relative;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid var(--white);
+            overflow: hidden;
+            margin-bottom: 2rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+        
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+        }
+
+        .hero .subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 1.5rem;
+            font-weight: 500;
+        }
+
+        .hero p {
+            max-width: 800px;
+            font-size: 1.1rem;
+            margin: 0 auto 2rem;
+            line-height: 1.8;
+        }
+
+        .cta-buttons a {
+            display: inline-block;
+            padding: 0.8rem 2rem;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: transform 0.3s, box-shadow 0.3s;
+            margin: 0 0.5rem;
+        }
+
+        .cta-buttons .btn-primary {
+            background: var(--white);
+            color: var(--primary-blue);
+        }
+
+        .cta-buttons .btn-secondary {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid var(--white);
+        }
+
+        .cta-buttons a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+        /* About Section */
+        #about .container {
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+
+        .about-image {
+            flex: 1;
+            text-align: center;
+        }
+        
+        .about-image img {
+            width: 100%;
+            max-width: 400px;
+            border-radius: 10px;
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        .about-content {
+            flex: 2;
+            font-size: 1.1rem;
+            line-height: 1.8;
+        }
+
+        /* Education & Experience Sections */
+        .section-box {
+            background-color: var(--section-bg);
+            padding: 3rem;
+            border-radius: 15px;
+            box-shadow: inset 0 0 15px rgba(0,0,0,0.05);
+        }
+
+        .education-list, .experience-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .education-item, .experience-item {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            margin-bottom: 1.5rem;
+            border-left: 5px solid var(--primary-blue);
+            transition: transform 0.3s ease;
+        }
+
+        .education-item:hover, .experience-item:hover {
+            transform: translateY(-5px);
+        }
+
+        .education-item h3, .experience-item h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.4rem;
+        }
+
+        .education-item .date, .experience-item .date {
+            color: #888;
+            font-style: italic;
+            font-size: 0.95rem;
+        }
+
+        .education-item p, .experience-item p {
+            margin-top: 1rem;
+            font-size: 1rem;
+        }
+
+        /* Skills Section */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+        }
+
+        .skill-category {
+            background: var(--white);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .skill-category:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+        }
+
+        .skill-category h3 {
+            color: var(--accent-blue);
+            margin-bottom: 1.5rem;
+            font-size: 1.3rem;
+        }
+
+        .skill-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.75rem;
+        }
+
+        .skill-list li {
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            padding: 0.5rem 1rem;
+            border-radius: 50px;
+            font-size: 0.9rem;
+            font-weight: 500;
+        }
+
+        /* Projects Section */
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background: var(--white);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .project-card .project-image {
+            width: 100%;
+            height: 200px;
+            background-color: #f5f5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .project-card .project-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-content {
+            padding: 1.5rem;
+        }
+
+        .project-content h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.5rem;
+            font-size: 1.35rem;
+        }
+        
+        .project-content p {
+            font-size: 1rem;
+        }
+        
+        .project-tech {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin-top: 1rem;
+        }
+
+        .tech-tag {
+            background-color: var(--light-gray);
+            color: var(--dark-gray);
+            padding: 0.3rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+        }
+
+        /* Contact Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            text-align: center;
+        }
+        
+        .contact-item {
+            padding: 1.5rem;
+            background: var(--light-gray);
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .contact-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .contact-item h3 {
+            color: var(--primary-blue);
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+        }
+        
+        .contact-item a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+        
+        .contact-item a:hover {
+            color: var(--primary-blue);
+        }
+
+        .contact-item span {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--dark-gray);
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .footer p {
+            margin-bottom: 0.5rem;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero .subtitle {
+                font-size: 1.2rem;
+            }
+
+            #about .container {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .hero-container {
+                flex-direction: row;
+                text-align: left;
+                align-items: center;
+                gap: 4rem;
+            }
+            .hero-content {
+                flex: 1;
+            }
+            .hero-image {
+                flex: 0 0 300px;
+            }
+            .profile-img-container {
+                margin: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header class="header-nav">
+        <nav class="nav-container">
+            <div class="logo">Abdulrahman</div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1>Abdulrahman Mohammed</h1>
+                <p class="subtitle">Junior Software Engineer</p>
+                <p>A passionate **Flutter developer** and computer science student at Helwan University Cairo. I'm dedicated to building elegant and functional mobile applications and am always eager to learn new technologies and solve complex problems. My journey is guided by the philosophy, **"Never stop learning because life never stops teaching."**</p>
+                <div class="cta-buttons">
+                    <a href="#contact" class="btn-primary">Get In Touch</a>
+                    <a href="#projects" class="btn-secondary">View Projects</a>
+                </div>
+            </div>
+            <div class="profile-img-container">
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <div class="about-content">
+                <p>I am a computer science student at **Helwan University Cairo**, with a primary focus on **mobile application development**. I specialize in **Flutter**, a framework that allows me to build beautiful, natively compiled applications for mobile, web, and desktop from a single codebase.</p>
+                <br>
+                <p>My academic foundation, combined with hands-on training, has equipped me with a strong understanding of software development principles. I've successfully completed specialized programs, including the DEPI and ITI summer training, which deepened my expertise in Flutter, Dart, state management with Bloc, Firebase, and REST API integration. I'm a quick learner and a dedicated team player, always ready to take on new challenges and contribute to impactful projects.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="section-box">
+        <div class="container">
+            <h2>Education</h2>
+            <ul class="education-list">
+                <li class="education-item">
+                    <h3>Bachelor of Computer Science</h3>
+                    <p class="date">Helwan University Cairo | 2021 - Present</p>
+                    <p>Pursuing a degree with a strong curriculum in algorithms, data structures, and software engineering. I have a particular interest in applying these core concepts to mobile and web development.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="experience" class="section-box">
+        <div class="container">
+            <h2>Training & Experience</h2>
+            <ul class="experience-list">
+                <li class="experience-item">
+                    <h3>Flutter Trainee</h3>
+                    <p class="date">DEPI Program | 2024</p>
+                    <p>Developed mobile applications using the Flutter framework. Gained practical experience with UI/UX design, effective state management, and seamless API integration. Collaborated with peers on various group projects, enhancing my teamwork skills.</p>
+                </li>
+                <li class="experience-item">
+                    <h3>Full Stack Mobile Development Trainee</h3>
+                    <p class="date">ITI Summer Training | 2024</p>
+                    <p>Completed an intensive training program covering Dart, Flutter, and Bloc for state management. The curriculum also included essential backend and web development concepts, focusing on Firebase for app backend services and foundational web technologies.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Mobile Development</h3>
+                    <ul class="skill-list">
+                        <li>Flutter Framework</li>
+                        <li>Dart Programming</li>
+                        <li>State Management (Bloc)</li>
+                        <li>Firebase Integration</li>
+                        <li>REST API Integration</li>
+                        <li>Responsive UI</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <ul class="skill-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript (Basic)</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Concepts</h3>
+                    <ul class="skill-list">
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Android Studio</li>
+                        <li>Problem Solving</li>
+                        <li>Object-Oriented Programming (OOP)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="section-box">
+        <div class="container">
+            <h2>Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                    </div>
+                    <div class="project-content">
+                        <h3>Weather App</h3>
+                        <p>A Flutter application that provides real-time weather forecasts by integrating with a public weather API. The app features a clean UI and displays key meteorological data like temperature, humidity, and wind speed.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">API Integration</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                    </div>
+                    <div class="project-content">
+                        <h3>BMI Calculator App</h3>
+                        <p>A simple and user-friendly Flutter application to calculate a user's Body Mass Index (BMI). It demonstrates proficiency in handling user input, performing calculations, and providing responsive, dynamic UI updates.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">Dart</span>
+                            <span class="tech-tag">UI/UX</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p>A personal portfolio website built from scratch to showcase my skills and projects. The site is fully responsive and demonstrates foundational knowledge of web development with HTML, CSS, and basic JavaScript.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        
+                    </div>
+                    <div class="project-content">
+                        <h3>Internship Portal</h3>
+                        <p>A microservices-based project for an internship management system. This project demonstrates knowledge of distributed systems, API communication, and structured software architecture, a key component of my training.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Microservices</span>
+                            <span class="tech-tag">Backend</span>
+                            <span class="tech-tag">RESTful APIs</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <div class="container">
+            <h2>Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-item">
+                    <span>📧</span>
+                    <h3>Email</h3>
+                    <p>
+                        <a href="mailto:your.email@example.com">your.email@example.com</a>
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span>💼</span>
+                    <h3>LinkedIn</h3>
+                    <p>
+                        <a href="https://www.linkedin.com/in/abdulrahman-mohammed" target="_blank">linkedin.com/in/abdulrahman-mohammed</a>
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span>🐙</span>
+                    <h3>GitHub</h3>
+                    <p>
+                        <a href="https://github.com/Abdulrahman-20-3" target="_blank">github.com/Abdulrahman-20-3</a>
+                    </p>
+                </div>
+                <div class="contact-item">
+                    <span>💬</span>
+                    <h3>WhatsApp</h3>
+                    <p>
+                        <a href="https://wa.me/+20XXXXXXXXX" target="_blank">Start a chat</a>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Abdulrahman Mohammed. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

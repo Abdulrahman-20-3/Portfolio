@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <title>Abdulrahman Mohammed | Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <h1 class="brand name">AMA</h1>
+        <nav>
+            <li><a href="#about">About</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </nav>
+        <button id="theme-toggle" onclick="toggleTheme()">
+            <i class="fa-solid fa-moon"></i>
+        </button>
+    </header>
+
+    <main>
+        <section id="about" class="about">
+            <div class="overview">
+                <h2>Abdulrahman Mohammed Abdullatif</h2>
+                <div></div>
+                <h3>Computer Science Student | Junior Flutter Developer | Life-long self learner</h3>
+                <p>
+                    A Computer Science student with a solid foundation in programming and CS concepts.
+                    Passionate about Flutter development and eager to create innovative cross-platform mobile
+                    applications.
+                    Driven by value and desire to turn real-world challenges into practical solutions especially in
+                    areas like learning & education, and productivity, where technology can make a meaningful
+                    difference.
+                    As a proactive learner, I consistently seek to grow, expand my skill set and staying up-to-date with
+                    emerging technologies and best practices to deliver impactful software solutions.
+                </p>
+                <div class="cta-buttons">
+                    <button class="primary" onclick="window.location.href='#contact'">Get in touch</button>
+                    <button class="secondary" onclick="window.location.href='#projects'">View projects</button>
+                </div>
+            </div>
+            <avatar><img src="/assets/images/Profile.jpg" alt="Profile Picture"></avatar>
+        </section>
+        <section id="education" class="education">
+            <div class="section-title">
+                <h2>Education</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="education-card">
+                <h3>Bachelor of Computer Science</h3>
+                <h4>Helwan University Cairo (2022 - Present) <br> Expected graduation: 2026</h4>
+                <p>comprehensive learning in computer sciences with focus on fundamental programming concepts, data
+                    structures, algorithms, databases, computer architecture, and operating systems</p>
+            </div>
+            <div class="education-card">
+                <h3>STEM education (High school degree)</h3>
+                <h4>Bani sweif STEM School (2019 - 2022)</h4>
+                <p>Intensive curriculum emphasizing science, technology, engineering, and mathematics (STEM) subjects,
+                    fostering critical thinking, problem-solving skills, and a strong foundation in scientific
+                    principles and technological applications</p>
+            </div>
+        </section>
+        <section id="experience" class="experience-section">
+            <div class="section-title">
+                <h2>Experience</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="timeline-container">
+                <ul class="timeline">
+                    <li class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Software development trainee | junior flutter developer</h3>
+                            <h4>ITI Software development summer code camp | summer 2025</h4>
+                            <p>Completed an intensive software development course focusing on mastering mobile app
+                                development and flutter concepts like Widgets (UI components), state management using
+                                BLoC, Firebase integration, and backend connectivity. Explored end-to-end web
+                                technologies to complement software development skills. Gained better knowledge about
+                                coding workflow, debugging, and collaborative project skills using Git/GitHub.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>Mobile app development Trainee (flutter)</h3>
+                            <h4>DEPI (Digital Egypt pioneer initiative) Program | summer 2024</h4>
+                            <p>Attended introductory Flutter program under supervision of Egypt’s Ministry of
+                                Communications and Information Technology (MCIT). Learned fundamental Flutter concepts:
+                                widgets, layouts, navigation, and basic state handling. Built a mini app project with
+                                peers to apply learned concepts practically. Developed soft skills including
+                                communication, collaboration and problem-solving.</p>
+                        </div>
+                    </li>
+                    <li class="timeline-item">
+                        <div class="timeline-content">
+                            <h3>InnovEgypt Program Participant</h3>
+                            <h4>Technology Innovation and Entrepreneurship Center (TIEC) | october 2023</h4>
+                            <p>Participated in a structured 45-hour program focusing on innovation and entrepreneurship.
+                                Learned design thinking, business model development, and prototyping techniques. Applied
+                                problem-solving and creative thinking in practical group projects. Gained foundational
+                                skills in planning, pitching, and executing innovative solutions that most of them
+                                depends on software nowadays.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="skills" class="skills">
+            <div class="section-title">
+                <h2>Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid-four-columns">
+                <div class="skills-column">
+                    <h3>Mobile Development</h3>
+                    <ul>
+                        <li>Dart</li>
+                        <li>Flutter Framework</li>
+                        <li>State Management (Bloc)</li>
+                        <li>Firebase Integration</li>
+                        <li>REST API Integration</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Web Technologies</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript (Basic)</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Tools & Databases</h3>
+                    <ul>
+                        <li>Git & GitHub</li>
+                        <li>VS Code</li>
+                        <li>Android Studio</li>
+                        <li>Figma (UI/UX Design)</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Programming & Concepts</h3>
+                    <ul>
+                        <li>C</li>
+                        <li>C++</li>
+                        <li>Java</li>
+                        <li>MySQL</li>
+                        <li>Software Design & Modelling</li>
+                        <li>Prompt Engineering</li>
+                    </ul>
+                </div>
+                <div class="skills-column">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Growth Mindset</li>
+                        <li>Problem Solving</li>
+                        <li>Communication</li>
+                        <li>Collaboration & Teamwork</li>
+                        <li>Adaptability & Resilience</li>
+                        <li>Attention to Details</li>
+                        <li>Innovation</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="projects">
+            <div class="section-title">
+                <h2>Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>BMI Calculator</h3>
+                    <p>A simple mobile application to calculate a person's Body Mass Index (BMI) based on their height and weight, providing immediate health feedback.</p>
+                    <ul class="technologies-list">
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>State Management</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3>Weather App</h3>
+                    <p>A cross-platform mobile app that fetches and displays real-time weather data for any location, using a public weather API.</p>
+                    <ul class="technologies-list">
+                        <li>Flutter</li>
+                        <li>Dart</li>
+                        <li>REST API</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3>Internship Portal (Microservices)</h3>
+                    <p>A complex application designed with a microservices architecture to manage the internship application process for students and companies.</p>
+                    <ul class="technologies-list">
+                        <li>Microservices</li>
+                        <li>Java</li>
+                        <li>Spring Boot</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3>Bug Tracking App</h3>
+                    <p>A desktop application built with Java to help development teams manage and track bugs efficiently throughout the software development lifecycle.</p>
+                    <ul class="technologies-list">
+                        <li>Java</li>
+                        <li>OOP</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3>Personal Portfolio</h3>
+                    <p>Your personal website, created to showcase your skills, experience, and projects to potential employers and clients.</p>
+                    <ul class="technologies-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </div>
+                <div class="project-card">
+                    <h3>E-commerce Frontend</h3>
+                    <p>A responsive and modern frontend for an e-commerce website, featuring product listings, a shopping cart, and a checkout page.</p>
+                    <ul class="technologies-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <section id="contact" class="contact">
+            <div class="section-title">
+                <h2>Contact Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-content">
+                <p>Feel free to reach out to me for collaborations, inquiries, or just to say hello.</p>
+                <div class="contact-icons">
+                    <a href="mailto:your.email@example.com" target="_blank">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/your-profile" target="_blank">
+                        <i class="fa-brands fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/your-username" target="_blank">
+                        <i class="fa-brands fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://wa.me/your-number" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>All right reserved<span>
+        &
+    </span>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>

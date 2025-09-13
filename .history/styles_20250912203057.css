@@ -1,0 +1,48 @@
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center; /* يبقي كل حاجة في النص عمودي */
+    padding: 0 20px;    /* padding جانبي بس */
+    height: 40px;        /* ارتفاع الهيدر */
+}
+
+h1.brand.name {
+    font-size: 1.2rem;   /* قلل الحجم ليناسب الهيدر */
+    margin: 0;
+}
+
+nav {
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    gap: 15px;           /* مسافة صغيرة بين الروابط */
+    align-items: center;  /* يبقى في النص عمودي */
+}
+
+nav li a {
+    padding: 0;           /* بدون padding عمودي */
+    text-decoration: none;
+    color: var(--dark-gray);
+    font-weight: bold;
+    font-size: 0.9rem;    /* قلل حجم الخط ليناسب الهيدر */
+    transition: color 0.3s;
+}
+
+nav li a:hover {
+    background-color: #ecf0f1;
+    border-bottom: 3px solid #0742d9;
+    padding-bottom: 0;     /* خليها بدون padding عمودي */
+    transition: border-bottom ease;
+}
+
+button#theme-toggle {
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 25px;       /* قلل حجم الزر ليناسب الهيدر */
+    transition: color 0.3s ease;
+}
+
+button#theme-toggle:hover {
+    color: var(--accent-blue);
+}
